@@ -29,7 +29,7 @@
      Burn: real fire. Letters catch fire one by one, glow, rise as ash, and the page puts itself back.
      Dragons: three small, cute dragons fly across breathing fire; letters they breathe on catch fire. */
   var reduceFx = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var FX_SEL = "header h1, header .lead, header .eyebrow, main h2, main .sub, .pcard h3, .pcard p, .soon li";
+  var FX_SEL = "header h1, header .lead, header .eyebrow, main h2, main .sub, .tile h3, .tile p, .soon li";
   var fxOn = false, fxSaved = [], fxChars = [];
   function fxWrap() {
     if (fxOn) return; fxOn = true; fxSaved = []; fxChars = [];
