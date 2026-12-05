@@ -2,101 +2,47 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Funsies: just for fun</title>
-<meta name="description" content="Games to play right here, a list of fun places on the web, and a page you are invited to wreck. Free, no sign-up. Part of the elevat.ing family of websites.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Funsies: just for fun">
-<meta property="og:description" content="Everything here exists to have fun. Games, toys, and a page you are invited to wreck.">
-<meta property="og:url" content="https://funsies.fun/">
-<meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#e8643c">
-<meta name="color-scheme" content="light dark">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="icons/icon-192.png">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>funsies.fun | Coming in early 2027</title>
+<meta name="description" content="funsies.fun is not finished yet. We are working to have our websites done by early 2027. Until then, here is a game to play.">
+<meta property="og:title" content="funsies.fun | Coming in early 2027">
+<meta property="og:description" content="This site is not finished yet. Until then, here is a game to play.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="/smash/icons/icon-32.png" sizes="32x32" type="image/png">
+<style>
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:#0b1020;color:#eef2ff;font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;display:flex;flex-direction:column;min-height:100dvh}
+a{color:#9ec5ff}
+a:focus-visible,button:focus-visible{outline:3px solid #ffd166;outline-offset:2px}
+header{padding:14px 16px 12px;padding-top:max(14px,env(safe-area-inset-top));border-bottom:1px solid #26304f;background:#101731}
+.in{max-width:980px;margin:0 auto}
+h1{font-size:1.25rem;margin:0 0 4px;overflow-wrap:anywhere}
+h1 span{color:#ffd166}
+p{margin:4px 0}
+.live{font-size:.9rem;color:#c3cbe6}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:8px}
+.btn{display:inline-block;background:#ffd166;color:#1a1a1a;font-weight:700;text-decoration:none;border-radius:999px;padding:10px 18px;min-height:44px;line-height:24px}
+main{flex:1 1 auto;display:flex;min-height:420px}
+iframe{flex:1 1 auto;width:100%;border:0;display:block;background:#0b1020}
+.sk{position:absolute;left:-999px}.sk:focus{left:8px;top:8px;background:#fff;color:#000;padding:8px;z-index:9}
+@media (max-width:520px){h1{font-size:1.1rem}body{font-size:15px}}
+</style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<div class="top"><div class="wrap">
-  <a class="mark" href="https://elevat.ing/" aria-label="The elevat.ing family of websites">
-    <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 56C22 48 6 37 6 22 6 13.7 12.7 7 21 7c4.9 0 8.6 2.4 11 6 2.4-3.6 6.1-6 11-6 8.3 0 15 6.7 15 15 0 15-16 26-26 34z" fill="#ffcc33" stroke="#e0a800" stroke-width="2.5" stroke-linejoin="round"/></svg>
-    <span>elevat.ing family</span></a>
-  <div id="picker"></div>
-</div></div>
-<header class="hero">
-  <div class="wrap">
-    <p class="eyebrow">funsies.fun</p>
-    <h1><span>Funsies</span></h1>
-    <p class="lead">Everything here exists to have fun. Play a game, wander somewhere good on the web, or wreck this page.</p>
-    <nav class="hop" aria-label="On this page">
-      <a class="btn primary" href="#games">Games</a>
-      <a class="btn" href="#places">Fun places</a>
-      <a class="btn" href="#wreck-h">Wreck this page</a>
-      <button type="button" class="btn" id="surprise">Surprise me</button>
-      <button type="button" class="btn" id="install" hidden>Install the app</button>
-    </nav>
+<a class="sk" href="#game">Skip to the game</a>
+<header>
+  <div class="in">
+    <h1><span>funsies.fun</span> is not finished yet</h1>
+    <p>We are a very small team, and we are not done with our mission. We are working to have our websites done by early 2027. Until then, here is a game to play.</p>
+    <div class="row">
+      <a class="btn" href="/smash/">Play Fennsmash full screen</a>
+      <span class="live">Live now: <a href="https://ilovedogs.dog/">ilovedogs.dog</a>, <a href="https://elevat.ing/">elevat.ing</a>, <a href="https://universemodel.ai/">universemodel.ai</a>, and <a href="https://humanity.careers/">humanity.careers</a>.</span>
+    </div>
   </div>
 </header>
-<main id="main">
-  <nav class="wrap famsites" aria-labelledby="fam-h">
-    <h2 id="fam-h" class="fam-h">Our family of websites</h2>
-    <ul class="fam">
-      <li><a href="https://elevat.ing/">elevat.ing<small>Start here</small></a></li>
-      <li><a href="https://claudebomb.com/">claudebomb.com<small>Free AI prompts</small></a></li>
-      <li><a href="https://personaldash.life/">personaldash.life<small>Your free dashboard</small></a></li>
-      <li><a href="https://endgame.life/">endgame.life<small>Life in 2036</small></a></li>
-      <li><a href="https://reactionapp.life/">reactionapp.life<small>Record your reactions</small></a></li>
-      <li><a href="https://workdash.life/">workdash.life<small>The work dashboard</small></a></li>
-      <li><a href="https://ilovedogs.dog/">ilovedogs.dog<small>Friendly dog signals</small></a></li>
-      <li><a href="https://universemodel.ai/">universemodel.ai<small>The universe model</small></a></li>
-      <li><a href="games/">funsies.fun/games<small>Games for every generation</small></a></li>
-    </ul>
-  </nav>
-  <section class="wrap" id="favs" aria-labelledby="favs-h" hidden>
-    <h2 id="favs-h">Your favorites</h2>
-    <p class="sub">Saved in this browser only. Press a star again to remove it.</p>
-    <ul id="favlist" class="tiles"></ul>
-  </section>
-  <section class="wrap" id="games" aria-labelledby="play-h">
-    <h2 id="play-h">Games</h2>
-    <p class="sub">Free, no sign-up, no ads from us. Press the star on anything to keep it in your favorites.</p>
-    <ul id="gamelist" class="tiles"></ul>
-    <div id="stage" class="stage" hidden>
-      <div class="stage-bar"><h3 id="stage-t" tabindex="-1"></h3><div class="row"><a class="btn" id="stage-new" target="_blank" rel="noopener">Open in new tab</a><button type="button" class="btn primary" id="stage-x">Close game</button></div></div>
-      <div id="stage-body"></div>
-    </div>
-    <noscript><p class="sub">Turn on JavaScript to play here, or go straight to <a href="https://claudebomb.com/smash/">Fennsmash</a>, the <a href="https://reactionapp.life/app/">Reaction App</a> and the <a href="games/">family games list</a>.</p></noscript>
-  </section>
-  <section class="wrap" id="places" aria-labelledby="places-h">
-    <h2 id="places-h">Fun places on the web</h2>
-    <p class="sub">Good corners of the internet, picked by hand. None of them are ours, none are affiliated with us, and none of these links earn us anything. Each opens in a new tab. Prices and terms can change, so check before you pay for anything.</p>
-    <div id="chips" class="chips" role="group" aria-label="Show a kind of place"></div>
-    <ul id="placelist" class="tiles"></ul>
-    <p id="places-n" class="small" role="status" aria-live="polite"></p>
-  </section>
-  <section class="wrap" aria-labelledby="wreck-h">
-    <h2 id="wreck-h">Wreck this page</h2>
-    <p class="sub">Press a button and watch this page misbehave. It always puts itself back.</p>
-    <div id="wreck" class="wreck"></div>
-  </section>
-  <section class="wrap" aria-labelledby="soon-h">
-    <h2 id="soon-h">Coming soon</h2>
-    <ul class="soon"><li>More games</li><li>More toys</li><li><a href="games/#app-preview">The build-a-game-together app</a></li></ul>
-  </section>
+<main id="game">
+  <iframe src="/smash/" title="Fennsmash, a game where you knock down structures" allow="fullscreen"></iframe>
 </main>
-<footer>
-  <div class="wrap">
-    <h2 class="foot-h">All our sites</h2>
-    <ul id="footlinks" class="foot"></ul>
-    <p><a class="btn primary" href="https://discord.gg/gEnC8TpNc" rel="noopener">Join us on Discord</a></p>
-    <p class="small"><a href="https://elevat.ing/">More about us</a></p>
-  </div>
-</footer>
-<script src="js/hub.js?v=1"></script>
-<script src="js/app.js?v=3"></script>
-<script src="js/hmr-dock.js?v=6.10.2" data-site="funsies.fun" data-design=".pk-open" data-design-panel=".pk-panel" defer></script>
-<script src="https://hmrfamily.life/x/hmr-aud.js?v=1" defer></script>
 </body>
 </html>
